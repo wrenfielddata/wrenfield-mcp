@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "apify_fpr": "qx6tzs",
   "owner": "wrenfield-data",
   "mcpBase": "https://mcp.apify.com",
@@ -20,6 +20,7 @@
         "keyword-demand-by-country",
         "local-keyword-demand",
         "domain-authority-traffic-checker",
+        "website-traffic-checker",
         "google-trends-scraper",
         "google-ads-transparency-scraper",
         "competitor-keywords",
@@ -98,7 +99,6 @@
     "google-jobs-scraper",
     "google-shopping-price-comparison",
     "walmart-product-scraper",
-    "home-depot-lowes-scraper",
     "shopify-store-scraper",
     "tripadvisor-reviews-scraper",
     "youtube-transcript-scraper",
@@ -141,6 +141,7 @@
     "company-enrichment": "One row per domain: company facts, public emails and phones, socials, tech stack and AI-crawler readiness",
     "ai-search-volume-checker": "Estimated monthly AI search volume (ChatGPT and Google AI) per keyword, with 12-month history and a rising/falling trend, 90+ countries",
     "keyword-demand-by-country": "One keyword list checked in up to 94 countries at once: volume, CPC, difficulty, trend per country, markets ranked and best market per keyword",
-    "local-keyword-demand": "Local service demand city by city from live Keyword Planner: searches, CPC and top-of-page bids for near-me and city keywords, cities ranked"
+    "local-keyword-demand": "Local service demand city by city from live Keyword Planner: searches, CPC and top-of-page bids for near-me and city keywords, cities ranked",
+    "website-traffic-checker": "Bulk website traffic: monthly Google search visits, ranking keywords and 12-month trend for up to 10,000 domains"
   }
 }
